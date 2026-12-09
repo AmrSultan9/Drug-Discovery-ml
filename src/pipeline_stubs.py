@@ -125,9 +125,14 @@ def balance_train_data(X_train, y_train, strategy: str = "smote"):
     return X_res, y_res
 
 
-def featurize_and_scale(train_df, test_df):
+def featurize_and_scale(train_df, test_df, **kwargs):
     """Amr: generate molecular features (descriptors/fingerprints) and fit/transform scaling."""
-    raise NotImplementedError("featurize_and_scale is not implemented yet")
+    try:
+        from src.featurization import featurize_and_scale as _featurize_and_scale
+    except ImportError:
+        from featurization import featurize_and_scale as _featurize_and_scale
+
+    return _featurize_and_scale(train_df, test_df, **kwargs)
 
 
 def predict_candidates(model, compounds_df, top_n=10):
