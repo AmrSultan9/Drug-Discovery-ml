@@ -91,7 +91,7 @@ def build_models(scale_pos_weight):
     models = {
         "Logistic Regression": LogisticRegression(
             class_weight="balanced",
-            penalty="l2",
+    
             max_iter=2000,
             solver="lbfgs",
             random_state=RANDOM_STATE,
