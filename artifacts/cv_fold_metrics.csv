@@ -1,0 +1,76 @@
+model,fold,metric,score
+Logistic Regression,1,pr_auc,0.27997322449315953
+Logistic Regression,2,pr_auc,0.29410340830705795
+Logistic Regression,3,pr_auc,0.3002897748761053
+Logistic Regression,4,pr_auc,0.3198155824288985
+Logistic Regression,5,pr_auc,0.381211857030225
+Logistic Regression,1,roc_auc,0.7692033950301667
+Logistic Regression,2,roc_auc,0.7834590893529614
+Logistic Regression,3,roc_auc,0.7824145193809708
+Logistic Regression,4,roc_auc,0.8045095556514676
+Logistic Regression,5,roc_auc,0.8259772988076659
+Logistic Regression,1,f1,0.27578215527230593
+Logistic Regression,2,f1,0.2515090543259557
+Logistic Regression,3,f1,0.27593818984547464
+Logistic Regression,4,f1,0.2809364548494983
+Logistic Regression,5,f1,0.3086548488008342
+Logistic Regression,1,precision,0.18829113924050633
+Logistic Regression,2,precision,0.16361256544502617
+Logistic Regression,3,precision,0.18518518518518517
+Logistic Regression,4,precision,0.1891891891891892
+Logistic Regression,5,precision,0.2032967032967033
+Logistic Regression,1,recall,0.5151515151515151
+Logistic Regression,2,recall,0.5434782608695652
+Logistic Regression,3,recall,0.5411255411255411
+Logistic Regression,4,recall,0.5454545454545454
+Logistic Regression,5,recall,0.6406926406926406
+Random Forest,1,pr_auc,0.45818998263590655
+Random Forest,2,pr_auc,0.4502974888595123
+Random Forest,3,pr_auc,0.4637987890831585
+Random Forest,4,pr_auc,0.5101176304892949
+Random Forest,5,pr_auc,0.5327696044937174
+Random Forest,1,roc_auc,0.7968670961584348
+Random Forest,2,roc_auc,0.8240927764464224
+Random Forest,3,roc_auc,0.857551620427664
+Random Forest,4,roc_auc,0.8472964007693886
+Random Forest,5,roc_auc,0.8824370882962786
+Random Forest,1,f1,0.44376899696048633
+Random Forest,2,f1,0.4307692307692308
+Random Forest,3,f1,0.42073170731707316
+Random Forest,4,f1,0.44376899696048633
+Random Forest,5,f1,0.46567164179104475
+Random Forest,1,precision,0.7448979591836735
+Random Forest,2,precision,0.7368421052631579
+Random Forest,3,precision,0.711340206185567
+Random Forest,4,precision,0.7448979591836735
+Random Forest,5,precision,0.75
+Random Forest,1,recall,0.31601731601731603
+Random Forest,2,recall,0.30434782608695654
+Random Forest,3,recall,0.2987012987012987
+Random Forest,4,recall,0.31601731601731603
+Random Forest,5,recall,0.33766233766233766
+XGBoost,1,pr_auc,0.41068563529458313
+XGBoost,2,pr_auc,0.4073119376658739
+XGBoost,3,pr_auc,0.40509316813437984
+XGBoost,4,pr_auc,0.4787995881634256
+XGBoost,5,pr_auc,0.5067882548731482
+XGBoost,1,roc_auc,0.7905985615434434
+XGBoost,2,roc_auc,0.8086429305032523
+XGBoost,3,roc_auc,0.8227181019746779
+XGBoost,4,roc_auc,0.8206023513946021
+XGBoost,5,roc_auc,0.8565135185075333
+XGBoost,1,f1,0.38202247191011235
+XGBoost,2,f1,0.37829457364341085
+XGBoost,3,f1,0.4131455399061033
+XGBoost,4,f1,0.40718562874251496
+XGBoost,5,f1,0.4360056258790436
+XGBoost,1,precision,0.30357142857142855
+XGBoost,2,precision,0.29397590361445786
+XGBoost,3,precision,0.3235294117647059
+XGBoost,4,precision,0.3112128146453089
+XGBoost,5,precision,0.3229166666666667
+XGBoost,1,recall,0.5151515151515151
+XGBoost,2,recall,0.5304347826086957
+XGBoost,3,recall,0.5714285714285714
+XGBoost,4,recall,0.5887445887445888
+XGBoost,5,recall,0.670995670995671
